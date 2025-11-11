@@ -1,0 +1,42 @@
+return {
+  -- { import = "lazyvim.plugins.extras.dap.core" },
+  { import = "lazyvim.plugins.extras.lang.rust" },
+  { import = "lazyvim.plugins.extras.lang.elixir" },
+  -- {
+  --   "lommix/bevy_inspector.nvim",
+  --   ft = "rust",
+  --   dependencies = {
+  --     "nvim-telescope/telescope.nvim",
+  --     "nvim-lua/plenary.nvim",
+  --   },
+  --   config = function()
+  --     require("bevy_inspector").setup({})
+  --   end,
+  --   cmd = { "BevyInspect", "BevyInspectNamed", "BevyInspectQuery" },
+  --   keys = {
+  --     { "<leader>bia", ":BevyInspect<cr>", desc = "Lists all entities" },
+  --     { "<leader>bin", ":BevyInspectNamed<cr>", desc = "Lists all named entities" },
+  --     {
+  --       "<leader>biq",
+  --       ":BevyInspectQuery<cr>",
+  --       desc = "Query a single component, continues to list all matching entities",
+  --     },
+  --   },
+  --   cond = function()
+  --     local cargo_toml = vim.fn.findfile("Cargo.toml")
+  --     if cargo_toml ~= "" then
+  --       local in_dependencies = false
+  --       for line in io.lines(cargo_toml) do
+  --         if line:match("%[dependencies%]") then
+  --           in_dependencies = true
+  --         elseif line:match("%[.+%]") then
+  --           in_dependencies = false
+  --         elseif in_dependencies and line:match("bevy%s*=") then
+  --           return true
+  --         end
+  --       end
+  --     end
+  --     return false
+  --   end,
+  -- },
+}
